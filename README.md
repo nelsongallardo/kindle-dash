@@ -121,3 +121,9 @@ The app is registered in `/var/local/appreg.db` with the same rows as the built-
 `/etc/upstart` is on the read-only root partition. Run `mntroot rw` before changing a file there and `mntroot ro` after.
 
 The app's web engine is WebKitGTK 1.0 (about Safari 5). Templates use table layouts, not grid or flexbox, and ES5 JavaScript. The app renders at 1860px without scaling, so `base.html` sets `zoom: 2` when `window.innerWidth > 1300`.
+
+## License
+
+kindle-dash is licensed under the [GNU General Public License v3.0 only](LICENSE).
+
+The bundled UnifrakturMaguntia font remains under the [SIL Open Font License 1.1](src/kindle_dash/static/fonts/OFL-UnifrakturMaguntia.txt).
