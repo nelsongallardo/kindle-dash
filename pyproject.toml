@@ -3,6 +3,8 @@ name = "kindle-dash"
 version = "0.1.0"
 description = "E-ink dashboard for a jailbroken Kindle Scribe: Home Assistant lights and Google Calendar"
 readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
 requires-python = ">=3.13"
 dependencies = [
     "fastapi>=0.165.0",
